@@ -1,6 +1,6 @@
 # Paroquia: Folheto de Cantos
 
-Site do folheto da Santa Missa, aberto pelo QR Code: https://1-leooliveira.github.io/Paroquia/
+Site do folheto da Santa Missa, aberto pelo QR Code: https://paroquianossasenhoradefatima-five.vercel.app/
 
 Feito com [Vite](https://vite.dev).
 
