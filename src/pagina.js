@@ -1,12 +1,15 @@
-// Lê folheto.txt e gera a página pronta em docs/.  Uso: node gerar.mjs
-import { readFileSync, writeFileSync } from 'node:fs';
-import { nossaSenhora, rosacea, rosaMini, simbolo } from './arte.mjs';
+// Lê folheto.txt e monta o cabeçalho e o corpo da página.
+import { readFileSync } from 'node:fs';
+import { nossaSenhora, rosacea, rosaMini, simbolo } from './arte.js';
 
-const ENDERECO = 'https://1-leooliveira.github.io/Paroquia/';
+// Na Vercel, o endereço vem do próprio projeto.
+const VERCEL = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+const ENDERECO = VERCEL ? `https://${VERCEL}/` : 'https://1-leooliveira.github.io/Paroquia/';
 const ler = (n) => readFileSync(new URL(n, import.meta.url), 'utf8').replace(/^\uFEFF/, '').replace(/\r/g, '');
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
-const [cabecalho, ...partes] = ler('folheto.txt').split(/^# /m);
+export function montar() {
+const [cabecalho, ...partes] = ler('../folheto.txt').split(/^# /m);
 const d = Object.fromEntries(
   cabecalho.split('\n').filter((l) => l.includes(':')).map((l) => {
     const i = l.indexOf(':');
@@ -56,12 +59,7 @@ ${nossaSenhora()}
 </div>
 <script>if (location.hash) document.documentElement.classList.add('com-canto')</script>`;
 
-const html = `<!DOCTYPE html>
-<html lang="pt-BR" class="sem-js">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${d.titulo}: ${d.celebracao}</title>
+const cabeca = `<title>${d.titulo}: ${d.celebracao}</title>
 <meta name="description" content="Cantos da Santa Missa na ${d.paroquia}, ${d.local}.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0b2145">
@@ -70,11 +68,9 @@ const html = `<!DOCTYPE html>
 <meta property="og:type" content="website">
 <meta property="og:url" content="${ENDERECO}">
 <meta property="og:image" content="${ENDERECO}compartilhar.png">
-<link rel="icon" href="${icone}">
-<style>${ler('estilo.css')}</style>
-</head>
-<body>
-${abertura}
+<link rel="icon" href="${icone}">`;
+
+const corpo = `${abertura}
 <a class="pular" href="#cantos">Ir para os cantos</a>
 <header class="abertura">
 ${rosacea()}
@@ -106,22 +102,7 @@ ${letra(c)}
 <dialog id="lista" aria-labelledby="t-lista">
 <div class="topo"><h2 id="t-lista">Cantos da Missa</h2><button type="button" id="fechar">Fechar</button></div>
 <div class="folha">${tamanho}${terco}</div>
-</dialog>
-<script>${ler('app.js')}</script>
-</body>
-</html>
-`;
-writeFileSync(new URL('docs/index.html', import.meta.url), html);
+</dialog>`;
 
-// Rede primeiro (para o folheto novo aparecer), cópia guardada se o sinal falhar.
-writeFileSync(new URL('docs/sw.js', import.meta.url), `self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open('folheto').then((c) => c.add('./'))); });
-self.addEventListener('activate', (e) => e.waitUntil(clients.claim()));
-self.addEventListener('fetch', (e) => {
-  if (e.request.mode !== 'navigate') return;
-  e.respondWith(fetch(e.request).then((r) => {
-    if (r.ok) { const copia = r.clone(); e.waitUntil(caches.open('folheto').then((c) => c.put('./', copia))); }
-    return r;
-  }).catch(() => caches.match('./')));
-});
-`);
-console.log(`Página gerada com ${cantos.length} cantos (${Math.round(html.length / 1024)} KB).`);
+return { cabeca, corpo };
+}
