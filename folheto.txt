@@ -1,0 +1,266 @@
+paroquia: Paróquia Nossa Senhora de Fátima
+local: Stella Maris, Salvador - BA
+titulo: Folheto de Cantos
+celebracao: Solenidade de Santa Maria, Mãe de Deus
+data: 01 de janeiro de 2027
+cor: Branco
+ocasiao: Dia Mundial da Paz
+versiculo: “Abençoe-te o Senhor e te guarde; faça brilhar sobre ti a sua face e te conceda a sua graça.”
+referencia: Nm 6,24-25
+
+# Entrada [maria]
+
+Ave Maria mãe de Jesus, mãe de quem o segue
+Mãe de quem tem fé!
+Ave Maria menina santa, namorada e noiva
+De São José!
+
+Ave Maria lá de Belém, lá de Nazaré, lá de Jerusalém!
+Ave Maria de trezentos nomes, de tantos lugares amém
+
+Graciosa como quê, o criador te escolheu!
+E te fez especial por causa do menino que te concedeu
+Todo mundo fala desta graça tão maravilhosa que te aconteceu
+
+Eras tão especial, que Deus pediu a tua mão!
+Tu soubeste acreditar na vinda do messias, na libertação
+E bem antes de o trazer no ventre, já o concebias no teu coração!
+
+De rezar tu sabes mais que qualquer mãe que já rezou!
+Tu soubeste conversar com teu divino filho que te elogiou
+Eras grande porque praticavas a palavra santa que te iluminou!
+
+# Ato Penitencial [cruz]
+
+Confesso a Deus, Pai todo-poderoso,
+e a vós, irmãos, confesso que pequei
+por pensamentos, palavras, atos e omissões,
+por minha culpa, tão grande culpa.
+
+Piedade, Senhor, piedade, Senhor,
+piedade de nós! (2x)
+
+E peço à Virgem Maria, aos santos e anjos,
+e a vós, irmãos, eu peço que rogueis
+a Deus, que é Pai poderoso,
+para perdoar a minha culpa,
+tão grande culpa.
+
+Piedade, Senhor, piedade, Senhor,
+piedade de nós! (2x)
+
+# Glória [estrela]
+
+Glória a Deus nas alturas
+E paz na terra aos homens por Ele amados
+
+Senhor Deus, Rei dos céus, Deus Pai, Todo-Poderoso
+Nós Vos louvamos, Vos bendizemos
+Vos adoramos, Vos glorificamos
+Nós Vos damos graças por Vossa imensa glória
+
+Senhor Jesus Cristo, Filho unigênito
+Senhor Deus, Cordeiro de Deus, Filho de Deus Pai
+
+Vós que tirais o pecado do mundo
+Tende piedade de nós
+Vós que tirais o pecado do mundo
+Acolhei a nossa súplica
+Vós que estais à direita do Pai
+Tende piedade de nós
+
+Só Vós sois o Santo, só Vós o Senhor
+Só Vós o Altíssimo, Jesus Cristo
+Com o Espírito Santo, na glória de Deus Pai
+Amém!
+
+# Salmo Responsorial [lira]
+
+> Que Deus nos dê a sua graça e sua bênção. (Bis)
+
+Que Deus nos dê a sua graça e sua bênção, e sua face resplandeça sobre nós! Que na terra se conheça o seu caminho e a sua salvação por entre os povos.
+
+Exulte de alegria a terra inteira, pois julgais o universo com justiça; os povos governais com retidão, e guiais, em toda a terra, as nações.
+
+Que as nações vos glorifiquem, ó Senhor, que todas as nações vos glorifiquem! Que o Senhor e nosso Deus nos abençoe, e o respeitem os confins de toda a terra!
+
+# Aclamação ao Evangelho [livro]
+
+Buscai primeiro o reino de Deus e a sua justiça
+E tudo o mais vos será acrescentado
+Aleluia, aleluia
+
+Não só de pão o homem viverá, mas de toda palavra
+Que procede da boca de Deus
+Aleluia, aleluia
+
+Se vos perseguem por causa de mim, não esqueçais o porquê
+Não é o servo maior que o Senhor
+Aleluia, aleluia
+
+# Ofertório [trigo]
+
+Sobe a Jerusalém, virgem oferente sem igual
+Vai apresenta ao Pai teu Menino: Luz que chegou no Natal.
+E, junto à sua cruz, quando Deus morrer fica de pé.
+Sim, Ele te salvou, mas o ofereceste por nós com toda fé
+
+Nós vamos renovar este Sacrifício de Jesus:
+Morte e Ressurreição; vida que brotou de sua oferta na Cruz.
+Mãe, vem nos ensinar a fazer da vida uma oblação:
+Culto agradável a Deus é fazer a oferta do próprio coração.
+
+# Santo [chama]
+
+Santo, Santo, Santo!
+Senhor Deus do universo
+O céu e a terra proclamam
+A vossa glória!
+
+Hosana nas alturas, Hosana
+Hosana nas alturas, Hosana
+
+Bendito aquele que vem
+Em nome do Senhor
+Bendito aquele que vem
+Em nome do Senhor
+
+Hosana nas alturas, Hosana
+Hosana nas alturas, Hosana
+
+# Cordeiro de Deus [chirho]
+
+Cordeiro de Deus, que tiras o pecado do mundo
+Tende piedade, tende piedade
+Tende piedade, piedade de nós
+
+Cordeiro de Deus, que tiras o pecado do mundo
+Tende piedade, tende piedade
+Tende piedade, piedade de nós
+
+Cordeiro de Deus, que tiras o pecado do mundo
+Dai-nos a paz, dai-nos a paz
+Dai-nos a paz, Senhor
+A Vossa paz
+
+# Comunhão [calice]
+
+Quando Teu Pai revelou o segredo a Maria
+Que, pela força do Espírito, conceberia
+A Ti, Jesus, ela não hesitou logo em responder
+Faça-se em mim, pobre serva, o que a Deus aprouver
+
+Hoje imitando a Maria, que é imagem da igreja
+Nossa família outra vez Te recebe e deseja
+Cheia de fé, de esperança e de amor, dizer sim a Deus
+Eis aqui os Teus servos, Senhor
+
+> Ref.: Que a graça de Deus cresça em nós sem cessar
+> E de Ti, nosso Pai, venha o Espírito Santo de amor
+> Pra gerar e formar Cristo em nós
+
+Por um decreto do Pai, ela foi escolhida
+Para gerar-Te, ó Senhor, que és origem da vida
+Cheia do Espírito Santo no corpo e no coração
+Foi quem melhor cooperou com a Tua missão
+
+Na comunhão recebemos o Espírito Santo
+E vem contigo, Jesus, o Teu Pai sacrossanto
+Vamos agora ajudar-Te no plano da salvação
+Eis aqui os Teus servos, Senhor
+
+> Ref.: Que a graça de Deus cresça em nós sem cessar
+> E de Ti, nosso Pai, venha o Espírito Santo de amor
+> Pra gerar e formar Cristo em nós
+
+No coração de Maria, no olhar doce e terno
+Sempre tiveste na vida um apoio materno
+Desde Belém, Nazaré, só viveu para Te servir
+Quando morrias na cruz, Tua mãe estava ali
+
+Mãe amorosa da igreja, quer ser nosso auxílio
+Reproduzir nos cristãos as feições de Teu Filho
+Como Ela fez em Caná, nos convida a Te obedecer
+Eis aqui os Teus servos, Senhor
+
+> Ref.: Que a graça de Deus cresça em nós sem cessar
+> E de Ti, nosso Pai, venha o Espírito Santo de amor
+> Pra gerar e formar Cristo em nós
+
+# Pós Comunhão [belem]
+
+Noite feliz, noite feliz
+Ó Senhor, Deus de amor
+Pobrezinho nasceu em Belém
+Eis na lapa, Jesus nosso bem
+Dorme em paz, ó Jesus
+Dorme em paz, ó Jesus
+
+Noite feliz, noite feliz
+Eis que no ar vem cantar
+Aos pastores, os anjos dos céus
+Anunciando a chegada de Deus
+De Jesus, Salvador
+De Jesus, Salvador
+
+Noite feliz, noite feliz
+Ó Jesus, Deus da luz
+Quão afável é Teu coração
+Que quiseste nascer nosso irmão
+E a nós todos salvar
+E a nós todos salvar
+
+# Aspersão e Acolhimento [agua]
+
+É bênção sobre bênção, é bênção sobre bênção
+Vivendo cada dia no Senhor (2x)
+
+Irmão, você também
+É uma bênção para mim
+O que seria da minha vida
+Sem você
+
+Aperte a minha mão
+Sinta o meu coração
+Bater
+Eu te amo porque vejo
+Cristo em você
+
+É bênção sobre bênção, é bênção sobre bênção
+Vivendo cada dia no Senhor (2x)
+
+# Canto Final [coroa]
+
+Uma entre todas foi a escolhida
+Foste tu, Maria, serva preferida
+Mãe do meu Senhor
+Mãe do meu Salvador
+
+Maria, cheia de graça e consolo
+Venha caminhar com teu povo
+Nossa Mãe sempre serás
+Maria, cheia de graça e consolo
+Venha caminhar com teu povo
+Nossa Mãe sempre serás
+
+Roga pelos pecadores desta Terra
+Roga pelo povo que em seu Deus espera
+Mãe do meu Senhor
+Mãe do meu Salvador
+
+Maria, cheia de graça e consolo
+Venha caminhar com teu povo
+Nossa Mãe sempre serás
+Maria, cheia de graça e consolo
+Venha caminhar com teu povo
+Nossa Mãe sempre serás
+
+Maria, cheia de graça e consolo
+Venha caminhar com teu povo
+Nossa Mãe sempre serás
+Maria, cheia de graça e consolo
+Venha caminhar com teu povo
+Nossa Mãe sempre serás
+
+Nossa Mãe sempre serás
+Nossa Mãe sempre serás
